@@ -1,5 +1,6 @@
+// @use "healing-hands";
+@use "colors";
 @import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&display=swap");
-@import "colors";
 @import "footer";
 @import "intro";
 @import "mid-section";
@@ -22,13 +23,19 @@ p {
   margin: 0;
 }
 
+body {
+  font-family: var(--font-main), "Playfair Display", serif;
+  font-size: 1.2rem;
+  color: var(--text-body);
+  background-color: var(--text-light);
+}
+
 img,
 picture {
   inline-size: 100%;
   block-size: 100%;
   vertical-align: middle;
   font-style: italic;
-  color: var(--dark);
   background-repeat: no-repeat;
   background-size: cover;
   object-fit: cover;
@@ -57,6 +64,96 @@ a:not(header a) {
   }
 }
 
+p {
+  max-width: 650px;
+  font-weight: 400;
+  line-height: 1.7;
+  margin-bottom: .75em;
+}
+
+main {
+  @media (min-width: 992px) {
+    padding: .75rem 1.5rem .125rem;
+  }
+}
+
+// custom
+
+/* Buttons */
+button,
+span[role="button"] {
+  cursor: pointer;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 0.92rem;
+  padding: .75em 1.5em;
+  border-radius: .25rem;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  border: none;
+}
+
+.btn-primary {
+  background: var(--gradient-button);
+  color: #ffffff;
+  box-shadow: 0 4px 14px rgba(245, 158, 11, 0.28);
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 20px rgba(245, 158, 11, 0.35);
+}
+
+.btn-secondary {
+  background-color: var(--bg-surface);
+  color: var(--text-heading);
+  border: 1px solid var(--border-soft);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-secondary:hover {
+  background-color: #fff;
+  border-color: #cbd5e1;
+  transform: translateY(-1px);
+}
+
+.block-span {
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto max(10vh, 2rem);
+  padding: 0 1.5rem;
+}
+
+.content-container {
+  margin-bottom: 2rem;
+}
+
+.flex-desktop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-direction: column;
+
+  @media (min-width: 992px) {
+    flex-direction: row;
+  }
+}
+
+@media (min-width: 992px) {
+  .flex-desktop.reverse {
+    flex-direction: row-reverse;
+  }
+}
+
 footer a,
 header a {
   transition: opacity 350ms;
@@ -67,37 +164,58 @@ header a {
   }
 }
 
-button {
-  border: none;
-  background-color: transparent;
-  cursor: pointer;
-}
-
-///--- container ---///
-
-body {
-  font-family: "Playfair Display", serif;
-  font-size: .875rem;
-  color: var(--dark);
-  padding: 1rem;
-  background-color: var(--text-light);
-
-  &>div {
-    max-width: 1600px;
-    margin-inline: auto;
+@media (max-width: 991px) {
+  .desktop-hidden {
+    display: inline-block;
   }
 
-  @media (min-width: 992px) {
-    padding: .75rem 1.5rem .125rem;
+  .mobile-hidden {
+    display: none;
   }
 }
 
-/* header */
+@media (min-width: 992px) {
+  .desktop-hidden {
+    display: none;
+  }
+
+  .mobile-hidden {
+    display: inline-block;
+  }
+}
+
+/* headers */
+
+h1,
+h2,
+.title-1,
+.title-2 {
+  font-family: "Roboto", sans-serif;
+  font-weight: 900;
+  color: var(--accent);
+  max-width: 650px;
+  line-height: 1.15;
+  margin-bottom: 1em;
+}
+
+.title-1 {
+  font-size: max(5vw, 3rem);
+  letter-spacing: -.125ch;
+}
+
+.title-2 {
+  font-size: max(4.5vw, 2.5rem);
+}
+
+
 
 header {
   font-size: min(5vw, 2rem);
   font-family: "Roboto", sans-serif;
   font-weight: 600;
+  display: flex;
+  align-items: center;
+  background-color: pink;
 
   a {
     text-decoration: none;
@@ -117,7 +235,22 @@ header {
     }
   }
 
-  @media (min-width: 920px) {
-    padding: 1em 0 1.5em;
+  nav {
+    margin-left: auto;
+    background-color: aqua;
+
+    span {
+      font-size: 1rem;
+    }
   }
+
+  @media (min-width: 920px) {
+    padding: .5rem 1.25rem 1rem;
+  }
+}
+
+// sections specific
+
+.healing-hands .img-container {
+  flex-basis: 40%;
 }

@@ -1,0 +1,500 @@
+    :root {
+      --bg-canvas: #fcfbf9;
+      --bg-surface: #ffffff;
+      --bg-subtle: #f8f6f0;
+      --text-heading: #0f172a;
+      --text-body: #475569;
+      --text-muted: #94a3b8;
+      --accent-yellow: #f59e0b;
+      --accent-yellow-light: #fef3c7;
+      --accent-yellow-border: #fde68a;
+      --accent-emerald: #10b981;
+      --border-soft: #e7e5e0;
+      --border-card: #ece9e1;
+      --gradient-accent: linear-gradient(135deg, #f59e0b 0%, #10b981 100%);
+      --gradient-button: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
+      --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 12px 32px -4px rgba(15, 23, 42, 0.06);
+      --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+
+    /* Navigation */
+    header.healing-hands {
+      background: rgba(252, 251, 249, 0.88);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      border-bottom: 1px solid var(--border-soft);
+
+
+      .nav-wrapper {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        height: 76px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+        color: var(--text-heading);
+        font-weight: 700;
+        font-size: 1.12rem;
+        letter-spacing: -0.02em;
+      }
+
+      .brand-mark {
+        width: 28px;
+        height: 28px;
+        background: var(--gradient-accent);
+        border-radius: 8px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        color: #fff;
+        font-size: 1rem;
+        font-weight: 700;
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 32px;
+        list-style: none;
+      }
+
+      .nav-links a {
+        color: var(--text-body);
+        text-decoration: none;
+        font-size: 0.94rem;
+        font-weight: 500;
+        transition: color 0.15s ease;
+      }
+
+      .nav-links a:hover {
+        color: var(--text-heading);
+      }
+    }
+
+    section.healing-hands {
+      background-color: var(--bg-canvas);
+      color: var(--text-body);
+      font-family: var(--font-main);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+
+      .container {
+        width: 100%;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+
+      /* Buttons */
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 600;
+        font-size: 0.92rem;
+        padding: 11px 22px;
+        border-radius: 8px;
+        text-decoration: none;
+        cursor: pointer;
+        transition: all 0.2s ease;
+        border: none;
+      }
+
+      .btn-primary {
+        background: var(--gradient-button);
+        color: #ffffff;
+        box-shadow: 0 4px 14px rgba(245, 158, 11, 0.28);
+      }
+
+      .btn-primary:hover {
+        transform: translateY(-1px);
+        box-shadow: 0 6px 20px rgba(245, 158, 11, 0.35);
+      }
+
+      .btn-secondary {
+        background-color: var(--bg-surface);
+        color: var(--text-heading);
+        border: 1px solid var(--border-soft);
+        box-shadow: var(--shadow-sm);
+      }
+
+      .btn-secondary:hover {
+        background-color: #fff;
+        border-color: #cbd5e1;
+        transform: translateY(-1px);
+      }
+
+      /* Hero Section */
+      .hero-section {
+        padding: 100px 0 80px;
+        // display: flex;
+        // gap: 0;
+
+        .container {
+          // background-color: #b45309;
+          background-image: url("/assets/images/healling-hands.png");
+          background-size: 25vw auto;
+          background-repeat: no-repeat;
+          background-position: right 20%;
+        }
+
+        // .img-container {
+        //   width: 25rem;
+        //   height: auto;
+        //   background-color: pink;
+        // }
+
+        .hero-title {
+          font-size: clamp(2.4rem, 5vw, 3.8rem);
+          font-weight: 800;
+          letter-spacing: -0.03em;
+          line-height: 1.15;
+          color: var(--accent);
+          max-width: 800px;
+        }
+
+        .hero-desc {
+          font-size: 1.2rem;
+          color: var(--text-body);
+          max-width: 650px;
+          margin: 1em 0 3em;
+          font-weight: 400;
+          line-height: 1.7;
+        }
+
+        .hero-ctas {
+          display: flex;
+          gap: 16px;
+          margin-bottom: 56px;
+        }
+      }
+
+      /* Elegant Triage Card */
+      .triage-preview {
+        max-width: 740px;
+        background: var(--bg-surface);
+        border: 1px solid var(--border-card);
+        border-radius: 16px;
+        box-shadow: var(--shadow-md);
+        overflow: hidden;
+        text-align: left;
+      }
+
+      .triage-header {
+        padding: 16px 24px;
+        background: #faf9f6;
+        border-bottom: 1px solid var(--border-card);
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .triage-header-title {
+        font-size: 0.86rem;
+        font-weight: 600;
+        color: var(--text-heading);
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .badge-status {
+        font-size: 0.75rem;
+        padding: 2px 8px;
+        border-radius: 4px;
+        background: #dcfce7;
+        color: #166534;
+        font-weight: 600;
+      }
+
+      .triage-body {
+        padding: 24px;
+        display: grid;
+        gap: 14px;
+      }
+
+      .triage-row {
+        display: flex;
+        align-items: flex-start;
+        gap: 14px;
+        font-size: 0.94rem;
+      }
+
+      .icon-flag-fix {
+        color: var(--accent-emerald);
+        font-weight: bold;
+      }
+
+      .icon-flag-warn {
+        color: #e11d48;
+        font-weight: bold;
+      }
+
+      /* Diagnosis Section */
+      .diagnosis-section {
+        padding: 84px 0;
+        background-color: var(--bg-subtle);
+        border-top: 1px solid var(--border-soft);
+        border-bottom: 1px solid var(--border-soft);
+        text-align: center;
+      }
+
+      .diagnosis-inner {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+
+      .eyebrow {
+        font-size: 0.8rem;
+        font-weight: 700;
+        color: var(--accent-yellow);
+        text-transform: uppercase;
+        letter-spacing: 0.1em;
+        margin-bottom: 12px;
+      }
+
+      .section-title {
+        font-size: 2.1rem;
+        font-weight: 800;
+        color: var(--text-heading);
+        letter-spacing: -0.02em;
+        margin-bottom: 20px;
+      }
+
+      .diagnosis-quote {
+        font-size: 1.25rem;
+        color: var(--text-heading);
+        font-style: normal;
+        line-height: 1.7;
+        margin-bottom: 24px;
+        font-weight: 500;
+      }
+
+      .diagnosis-sub {
+        color: var(--text-muted);
+        font-size: 0.98rem;
+      }
+
+      /* Services Grid */
+      .services-section {
+        padding: 96px 0;
+      }
+
+      .grid-2x2 {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 28px;
+        margin-top: 48px;
+      }
+
+      .card {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-card);
+        border-radius: 14px;
+        padding: 34px 28px;
+        box-shadow: var(--shadow-sm);
+        transition: all 0.25s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-3px);
+        box-shadow: var(--shadow-md);
+        border-color: #cbd5e1;
+      }
+
+      .card-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 10px;
+        background: var(--accent-yellow-light);
+        color: #b45309;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.3rem;
+        margin-bottom: 20px;
+      }
+
+      .card-title {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--text-heading);
+        margin-bottom: 12px;
+        letter-spacing: -0.015em;
+      }
+
+      .card-desc {
+        color: var(--text-body);
+        font-size: 0.95rem;
+        line-height: 1.65;
+      }
+
+      /* Reality Check Table */
+      .comparison-section {
+        padding: 84px 0;
+        background-color: var(--bg-surface);
+        border-top: 1px solid var(--border-soft);
+        border-bottom: 1px solid var(--border-soft);
+      }
+
+      .table-container {
+        margin-top: 44px;
+        overflow-x: auto;
+        border: 1px solid var(--border-card);
+        border-radius: 12px;
+        box-shadow: var(--shadow-sm);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        text-align: left;
+        font-size: 0.95rem;
+      }
+
+      th {
+        background-color: #faf9f6;
+        padding: 16px 22px;
+        font-weight: 700;
+        border-bottom: 1px solid var(--border-card);
+        color: var(--text-heading);
+        font-size: 0.9rem;
+      }
+
+      td {
+        padding: 18px 22px;
+        border-bottom: 1px solid var(--border-card);
+        color: var(--text-body);
+      }
+
+      tr:last-child td {
+        border-bottom: none;
+      }
+
+      tr:nth-child(even) td {
+        background-color: #faf9f7;
+      }
+
+      .tag-vibe {
+        color: #991b1b;
+        font-weight: 500;
+      }
+
+      .tag-rehab {
+        color: #065f46;
+        font-weight: 600;
+      }
+
+      /* Intake Section */
+      .intake-section {
+        padding: 96px 0 110px;
+      }
+
+      .intake-box {
+        background-color: var(--bg-surface);
+        border: 1px solid var(--border-card);
+        border-radius: 18px;
+        padding: 48px;
+        max-width: 680px;
+        margin: 0 auto;
+        box-shadow: var(--shadow-md);
+      }
+
+      .intake-box h2 {
+        font-size: 2rem;
+        font-weight: 800;
+        color: var(--text-heading);
+        margin-bottom: 12px;
+        text-align: center;
+        letter-spacing: -0.02em;
+      }
+
+      .intake-box p {
+        color: var(--text-body);
+        text-align: center;
+        margin-bottom: 34px;
+        font-size: 1rem;
+      }
+
+      .form-group {
+        margin-bottom: 20px;
+      }
+
+      .form-label {
+        display: block;
+        margin-bottom: 8px;
+        font-size: 0.88rem;
+        font-weight: 600;
+        color: var(--text-heading);
+      }
+
+      .form-input,
+      .form-select,
+      .form-textarea {
+        width: 100%;
+        padding: 12px 16px;
+        background-color: #ffffff;
+        border: 1px solid var(--border-card);
+        border-radius: 8px;
+        color: var(--text-heading);
+        font-size: 0.95rem;
+        font-family: inherit;
+        outline: none;
+        transition: all 0.2s ease;
+      }
+
+      .form-input:focus,
+      .form-select:focus,
+      .form-textarea:focus {
+        border-color: var(--accent-yellow);
+        box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.12);
+      }
+
+      .form-textarea {
+        min-height: 100px;
+        resize: vertical;
+      }
+
+      /* Footer */
+      footer {
+        border-top: 1px solid var(--border-soft);
+        padding: 44px 0;
+        text-align: center;
+        color: var(--text-muted);
+        font-size: 0.88rem;
+        background-color: var(--bg-canvas);
+      }
+
+      footer p {
+        margin-bottom: 6px;
+      }
+
+      @media (max-width: 768px) {
+        .nav-links {
+          display: none;
+        }
+
+        .intake-box {
+          padding: 30px 20px;
+        }
+
+        .hero-ctas {
+          flex-direction: column;
+        }
+      }
+    }

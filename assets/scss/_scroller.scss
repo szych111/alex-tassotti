@@ -1,15 +1,3 @@
-h1 {
-  font-size: max(10vw, 5em);
-  letter-spacing: .125ch;
-}
-
-h1,
-h2 {
-  font-family: "Roboto", sans-serif;
-  font-weight: 900;
-  color: var(--accent);
-}
-
 .horizontal-scroller-container {
   --size: min(68vw, 500px);
   --gap: 2rem;

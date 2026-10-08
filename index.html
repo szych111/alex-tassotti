@@ -12,7 +12,7 @@
     <meta property="og:type" content="Web developer" />
     <meta property="og:description" content="Creative web developer" />
     <title>Alex TASSOTTI</title>
-    <link rel="stylesheet" href="./assets/scss/styles.css" />
+    <link rel="stylesheet" href="./assets/scss/style.css" />
     <link rel="icon" type="img/png" href="./assets/images/my-stuff-icon.png" />
     <link rel="stylesheet" href="https://use.typekit.net/wlv4dyr.css" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -28,50 +28,125 @@
     <div>
       <header class="header">
         <div>
-          <span class="square"></span> Alex TASSOTTI<span class="square"></span>
+          <span class="square"></span> AT Studio<span class="square"></span>
         </div>
+        <nav>
+          <span role="button" onclick="setLanguage('en')">EN</span>
+          <span role="button" onclick="setLanguage('pl')">PL</span>
+        </nav>
       </header>
       <main>
-        <div class="intro">
-          <div class="intro__img">
-            <img src="./assets/images/desk-laptop.jpg" alt="" />
-          </div>
-          <div class="quote-container">
-            <quote>
-              <span>,,</span>
-              <p>Simple is hard,</p>
-              <p>easy is harder,</p>
-              <p>invisible is hardest.</p>
-            </quote>
-          </div>
-        </div>
-        <div class="intro-description">
-          <p>
-            Visually engaging, intuitive and responsive web sites and
-            applications.
-          </p>
-          <p>Design, development and maintenance.</p>
-        </div>
-
-        <div class="mid-section">
-          <div class="selfie-wrapper">
-            <div class="face">
-              <div class="bun"></div>
-              <div class="eyes">
-                <div></div>
-                <div></div>
+        <section class="hero">
+          <div class="container">
+            <div class="flex-desktop">
+              <div>
+                <h1 class="title-1">
+                  <span class="block-span mobile-hidden">Web Development</span>
+                  <span class="block-span desktop-hidden">Web</span>
+                  <span class="desktop-hidden">Development</span>
+                  <span class="block-span">& Code Rehab</span>
+                </h1>
+                <div class="content-container">
+                  <p class="hero-desc">
+                    Design, development and maintenance of visually engaging,
+                    intuitive and responsive web sites and applications. Fixing
+                    imperfect or totally broken web sites.
+                  </p>
+                </div>
+                <div class="hero-ctas">
+                  <a
+                    href="https://www.linkedin.com/in/aleksandra-szychlinska"
+                    target="_blank"
+                    class="btn btn-secondary"
+                    >See my profile
+                    <svg
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="16"
+                      height="16"
+                      viewBox="0 0 16 16"
+                    >
+                      <path
+                        d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"
+                      />
+                    </svg>
+                  </a>
+                  <a href="healing-hands" class="btn btn-primary">Contact </a>
+                </div>
               </div>
-              <div class="glasses">
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
-                  <path
-                    d="M4 6a2 2 0 1 1 0 4 2 2 0 0 1 0-4m2.625.547a3 3 0 0 0-5.584.953H.5a.5.5 0 0 0 0 1h.541A3 3 0 0 0 7 8a1 1 0 0 1 2 0 3 3 0 0 0 5.959.5h.541a.5.5 0 0 0 0-1h-.541a3 3 0 0 0-5.584-.953A2 2 0 0 0 8 6c-.532 0-1.016.208-1.375.547M14 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0"
-                  />
-                </svg>
+              <div class="selfie-wrapper">
+                <div class="face">
+                  <div class="bun"></div>
+                  <div class="eyes">
+                    <div></div>
+                    <div></div>
+                  </div>
+                  <div class="glasses">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16">
+                      <path
+                        d="M4 6a2 2 0 1 1 0 4 2 2 0 0 1 0-4m2.625.547a3 3 0 0 0-5.584.953H.5a.5.5 0 0 0 0 1h.541A3 3 0 0 0 7 8a1 1 0 0 1 2 0 3 3 0 0 0 5.959.5h.541a.5.5 0 0 0 0-1h-.541a3 3 0 0 0-5.584-.953A2 2 0 0 0 8 6c-.532 0-1.016.208-1.375.547M14 8a2 2 0 1 1-4 0 2 2 0 0 1 4 0"
+                      />
+                    </svg>
+                  </div>
+                </div>
               </div>
             </div>
           </div>
-          <h1>Work<span class="text-primary">.</span></h1>
-        </div>
+        </section>
+
+        <!-- <div class="container">
+          <div class="intro">
+            <div class="intro__img">
+              <img src="./assets/images/desk-laptop.jpg" alt="" />
+            </div>
+            <div class="quote-container">
+              <quote>
+                <span>,,</span>
+                <p>Simple is hard,</p>
+                <p>easy is harder,</p>
+                <p>invisible is hardest.</p>
+              </quote>
+            </div>
+          </div>
+          <div class="intro-description">
+            <p>
+              Visually engaging, intuitive and responsive web sites and
+              applications.
+            </p>
+            <p>Design, development and maintenance.</p>
+          </div>
+        </div> -->
+
+        <section class="healing-hands">
+          <div class="container">
+            <div class="flex-desktop">
+              <h1 class="title-2">
+                <span class="block-span">Healing Hands</span>
+                <span class="block-span">for the</span>
+                <span class="block-span">Internet</span>
+              </h1>
+              <div class="img-container">
+                <img
+                  src="/assets/images/healing-hands.png"
+                  alt="hands surrounding a globe"
+                />
+              </div>
+            </div>
+            <div class="content-container">
+              <p>
+                Twoja strona internetowa jest Twoją wizytówką w sieci. Nie
+                powinna wylewać się poza ekran monitora ani telefonu (nawet tego
+                z iOS)
+              </p>
+              <p>
+                It shouldn't break on desktop and it shouldn't beak on mobile
+                devices either (not even iOS).
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <div class="container">
+          <h2 class="title-2">Work<span class="text-primary">.</span></h2>
 
         <div class="horizontal-scroller-container">
           <h2>gyr app</h2>
@@ -382,6 +457,7 @@
               </picture>
             </figure>
           </div>
+        </div>
         </div>
       </main>
 

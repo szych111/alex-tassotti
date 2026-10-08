@@ -16,6 +16,33 @@
 }
 
 .presentation {
+  p {
+    font-stretch: expanded;
+    line-height: 2;
+    font-size: .875rem;
+  }
+
+  h1,
+  h2 {
+    font-weight: 800;
+  }
+
+  h1,
+  h2 {
+    font-size: max(2rem, 5vw);
+    margin: 1em 0 .5em;
+  }
+
+  h2 {
+    font-size: max(1.25rem, 3vw);
+  }
+
+  .presentation-intro {
+    font-size: min(1.75rem, 5vw);
+    line-height: 1.5;
+  }
+
+
   .gyr-logo-container {
     --size: 3rem;
     width: calc(var(--size) * 3);
@@ -62,29 +89,6 @@
     }
   }
 
-  h1,
-  h2 {
-    font-weight: 800;
-  }
-
-  h1 {
-    font-size: max(2rem, 5vw);
-    margin-bottom: max(1.25rem, 3vw);
-  }
-
-  h2 {
-    font-size: max(1.25rem, 3vw);
-    margin-bottom: 1em;
-    text-align: right;
-    text-transform: capitalize;
-  }
-
-  .presentation-intro {
-    font-size: min(1.25rem, 3vw);
-    line-height: 1.5;
-    margin-bottom: max(1.25rem, 5vw);
-  }
-
   .distinct-text {
     font-weight: 600;
     color: var(--primary);
@@ -98,21 +102,10 @@
   }
 
   .row {
-    display: flex;
-    margin-block: 4rem;
+    margin-block: 2rem;
 
     .description {
-      padding: 5em 1em;
-
-      p {
-        font-stretch: expanded;
-        line-height: 2;
-        font-size: 1rem;
-      }
-    }
-
-    &>* {
-      flex-basis: 50%;
+      padding-block: 2em;
     }
 
     figure {
@@ -150,6 +143,29 @@
           height: var(--size);
           object-fit: cover;
         }
+      }
+    }
+  }
+
+  @media (min-width: 992px) {
+    p {
+      font-size: 1.125rem;
+    }
+
+    h2 {
+      text-align: right;
+    }
+
+    .row {
+      display: flex;
+      margin-block: 4rem;
+
+      .description {
+        padding: 5em 1em;
+      }
+
+      &>* {
+        flex-basis: 50%;
       }
     }
   }
