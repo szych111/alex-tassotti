@@ -27,12 +27,102 @@
   <body>
     <div>
       <header class="header">
-        <div>
-          <span class="square"></span> AT Studio<span class="square"></span>
+        <div class="logo">
+          <!-- <span class="square"></span> at studio<span class="square"></span> -->
+          <span class="at">at</span><span class="studio">stud</span
+          ><span class="i"></span><span class="studio">o</span>
         </div>
         <nav>
-          <span role="button" onclick="setLanguage('en')">EN</span>
-          <span role="button" onclick="setLanguage('pl')">PL</span>
+          <span
+            class="lang-switch active"
+            role="button"
+            onclick="setLanguage('en')"
+            >en</span
+          >
+          <span class="lang-switch" role="button" onclick="setLanguage('pl')"
+            >pl</span
+          >
+          <ul>
+            <li>
+              <a class="mobile-hidden" href="#code-rehab">code rehab</a>
+              <a class="desktop-hidden nav-icon" href="#code-rehab">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 16 16"
+                >
+                  <defs>
+                    <!-- Define your gradient here -->
+                    <!-- gradientUnits="userSpaceOnUse" makes it stretch seamlessly across both rectangles -->
+                    <linearGradient
+                      id="plusGradient"
+                      x1="0%"
+                      y1="0%"
+                      x2="100%"
+                      y2="100%"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop offset="0%" stop-color="#f59e0b" />
+                      <stop offset="100%" stop-color="#d97706" />
+                    </linearGradient>
+                  </defs>
+
+                  <rect
+                    x="6.5"
+                    y="3"
+                    width="3"
+                    height="10"
+                    rx="0.3"
+                    fill="url(#plusGradient)"
+                  />
+
+                  <rect
+                    x="3"
+                    y="6.5"
+                    width="10"
+                    height="3"
+                    rx="0.3"
+                    fill="url(#plusGradient)"
+                  />
+                </svg>
+              </a>
+            </li>
+
+            <li>
+              <a class="mobile-hidden" href="#triage">contact </a>
+              <a class="desktop-hidden nav-icon" href="#triage">
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  fill="currentColor"
+                  class="bi bi-envelope-fill"
+                  viewBox="0 0 16 16"
+                >
+                  <defs>
+                    <!-- Define your gradient here -->
+                    <!-- gradientUnits="userSpaceOnUse" makes it stretch seamlessly across both rectangles -->
+                    <linearGradient
+                      id="plusGradient"
+                      x1="0%"
+                      y1="0%"
+                      x2="100%"
+                      y2="100%"
+                      gradientUnits="userSpaceOnUse"
+                    >
+                      <stop offset="0%" stop-color="#f59e0b" />
+                      <stop offset="100%" stop-color="#d97706" />
+                    </linearGradient>
+                  </defs>
+                  <path
+                    fill="url(#plusGradient)"
+                    d="M.05 3.555A2 2 0 0 1 2 2h12a2 2 0 0 1 1.95 1.555L8 8.414zM0 4.697v7.104l5.803-3.558zM6.761 8.83l-6.57 4.027A2 2 0 0 0 2 14h12a2 2 0 0 0 1.808-1.144l-6.57-4.027L8 9.586zm3.436-.586L16 11.801V4.697z"
+                  />
+                </svg>
+              </a>
+            </li>
+          </ul>
         </nav>
       </header>
       <main>
@@ -41,10 +131,9 @@
             <div class="flex-desktop">
               <div>
                 <h1 class="title-1">
-                  <span class="block-span mobile-hidden">Web Development</span>
-                  <span class="block-span desktop-hidden">Web</span>
-                  <span class="desktop-hidden">Development</span>
-                  <span class="block-span">& Code Rehab</span>
+                  <span class="block-span">Web Design</span>
+                  <span class="block-span">& </span>
+                  <span class="block-span">Development</span>
                 </h1>
                 <div class="content-container">
                   <p class="hero-desc">
@@ -116,7 +205,7 @@
           </div>
         </div> -->
 
-        <section class="healing-hands">
+        <section id="code-rehab" class="healing-hands">
           <div class="container">
             <div class="flex-desktop">
               <h1 class="title-2">
@@ -146,319 +235,408 @@
         </section>
 
         <div class="container">
-          <h2 class="title-2">Work<span class="text-primary">.</span></h2>
+          <h2 class="title-2">Projects<span class="text-primary">.</span></h2>
 
-        <div class="horizontal-scroller-container">
-          <h2>gyr app</h2>
-          <div class="horizontal-scroller">
-            <div class="description">
-              <p>Design and development of project management application.</p>
-              <a href="/gyr.html" target="_blank">See</a>
+          <div class="horizontal-scroller-container">
+            <h2>gyr app</h2>
+            <div class="horizontal-scroller">
+              <div class="description">
+                <p>Design and development of project management application.</p>
+                <a href="https://gyr-app.com" target="_blank">See</a>
+              </div>
+              <figure>
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/projects-sliders/yrg/list-search-closed.png
+                    "
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/yrg/list-search-closed.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/projects-sliders/yrg/new-card-selects.png
+                    "
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/yrg/new-card-selects.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/projects-sliders/yrg/search-result-worker.png
+                    "
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/yrg/search-result-worker.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="
+                      ./assets/images/projects-sliders/yrg/stats-search-result.png
+                    "
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/yrg/stats-search-result.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
             </div>
-            <figure>
-              <picture>
-                <source
-                  srcset="
-                    ./assets/images/projects-sliders/yrg/list-search-closed.png
-                  "
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/yrg/list-search-closed.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="
-                    ./assets/images/projects-sliders/yrg/new-card-selects.png
-                  "
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/yrg/new-card-selects.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="
-                    ./assets/images/projects-sliders/yrg/search-result-worker.png
-                  "
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/yrg/search-result-worker.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="
-                    ./assets/images/projects-sliders/yrg/stats-search-result.png
-                  "
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/yrg/stats-search-result.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
+          </div>
+
+          <div class="horizontal-scroller-container">
+            <h2>parle</h2>
+            <div class="horizontal-scroller">
+              <div class="description">
+                <p>Design and development of English school website.</p>
+              </div>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/parle/parle-1.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/parle/parle-1.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/parle/parle-3.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/parle/parle-3.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/parle/parle-2.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/parle/parle-2.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/parle/parle-4.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/parle/parle-4.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+            </div>
+          </div>
+
+          <div class="horizontal-scroller-container">
+            <h2>foom</h2>
+            <div class="horizontal-scroller">
+              <div class="description">
+                <p>
+                  An AI-based project including a website and an application
+                  enabling users to create, customise and launch social media
+                  robots.
+                </p>
+                <a href="https://foomclub.ai" target="_blank">See</a>
+              </div>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/foom/foom-1.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/foom/foom-1.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/foom/foom-2.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/foom/foom-2.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/foom/foom-3.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/foom/foom-3.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/foom/foom-4.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/foom/foom-4.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+            </div>
+          </div>
+          <div class="horizontal-scroller-container">
+            <h2>adshares</h2>
+            <div class="horizontal-scroller">
+              <div class="description">
+                <p>Development of Adshares website.</p>
+                <a href="https://adshares.net" target="_blank">See</a>
+              </div>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/ads/ads-1.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/ads/ads-1.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/ads/ads-2.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/ads/ads-2.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/ads/ads-3.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/ads/ads-3.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/ads/ads-4.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/ads/ads-4.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/ads/ads-5.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/ads/ads-5.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+            </div>
+          </div>
+          <div class="horizontal-scroller-container">
+            <h2>grow space</h2>
+            <div class="horizontal-scroller">
+              <div class="description">
+                <p>Development of Grow Space foundation's website.</p>
+                <a href="https://emocjonalnebhp.pl/" target="_blank">See</a>
+              </div>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/emo/emo-1.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/emo/emo-1.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/emo/emo-2.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/emo/emo-2.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/emo/emo-3.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/emo/emo-3.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+              <figure>
+                <picture>
+                  <source
+                    srcset="./assets/images/projects-sliders/emo/emo-4.png"
+                    media="(orientation: landscape)"
+                  />
+                  <img
+                    src="./assets/images/projects-sliders/emo/emo-4.png"
+                    alt=""
+                  />
+                </picture>
+              </figure>
+            </div>
           </div>
         </div>
 
-        <div class="horizontal-scroller-container">
-          <h2>parle</h2>
-          <div class="horizontal-scroller">
-            <div class="description">
-              <p>Design and development of English school website.</p>
-            </div>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/parle/parle-1.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/parle/parle-1.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/parle/parle-3.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/parle/parle-3.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/parle/parle-2.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/parle/parle-2.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/parle/parle-4.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/parle/parle-4.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-          </div>
-        </div>
-
-        <div class="horizontal-scroller-container">
-          <h2>foom</h2>
-          <div class="horizontal-scroller">
-            <div class="description">
+        <section id="triage" class="intake-section">
+          <div class="container">
+            <div class="intake-box">
+              <h2>Got a page that’s acting weird?</h2>
               <p>
-                An AI-based project including a website and an application
-                enabling users to create, customise and launch social media
-                robots.
+                Share your link and what feels broken. I’ll review your site and
+                send back a clear, non-technical triage summary of how to fix
+                it.
               </p>
-              <a href="https://foomclub.ai" target="_blank">See</a>
+
+              <form
+                onsubmit="event.preventDefault(); alert('Triage request received! I will review your page shortly.');"
+              >
+                <div class="form-group">
+                  <label class="form-label" for="site-url">Website URL</label>
+                  <input
+                    type="url"
+                    id="site-url"
+                    class="form-input"
+                    placeholder="https://yourwebsite.com"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="primary-issue"
+                    >Main Issue</label
+                  >
+                  <select id="primary-issue" class="form-select">
+                    <option value="mobile">
+                      Layout broken on mobile / unexpected sideways scrolling
+                    </option>
+                    <option value="ai">
+                      Built with AI and now tangled or unpredictable
+                    </option>
+                    <option value="speed">Page feels slow or heavy</option>
+                    <option value="interactive">
+                      Buttons, forms, or interactive pieces failing
+                    </option>
+                    <option value="feature">
+                      Need to add new features without breaking existing code
+                    </option>
+                    <option value="general">
+                      General visual polish &amp; code cleanup
+                    </option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="notes"
+                    >Brief Description (Optional)</label
+                  >
+                  <textarea
+                    id="notes"
+                    class="form-textarea"
+                    placeholder="e.g., 'The menu freezes on iPhone and the pricing section overlaps on tablet screens.'"
+                  ></textarea>
+                </div>
+
+                <div class="form-group">
+                  <label class="form-label" for="email"
+                    >Your Email Address</label
+                  >
+                  <input
+                    type="email"
+                    id="email"
+                    class="form-input"
+                    placeholder="name@company.com"
+                    required
+                  />
+                </div>
+
+                <button
+                  type="submit"
+                  class="btn btn-primary"
+                  style="
+                    width: 100%;
+                    padding: 14px;
+                    font-size: 1rem;
+                    margin-top: 10px;
+                  "
+                >
+                  Request Triage Diagnosis
+                </button>
+              </form>
             </div>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/foom/foom-1.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/foom/foom-1.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/foom/foom-2.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/foom/foom-2.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/foom/foom-3.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/foom/foom-3.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/foom/foom-4.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/foom/foom-4.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
           </div>
-        </div>
-        <div class="horizontal-scroller-container">
-          <h2>adshares</h2>
-          <div class="horizontal-scroller">
-            <div class="description">
-              <p>Development of Adshares website.</p>
-              <a href="https://adshares.net" target="_blank">See</a>
-            </div>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/ads/ads-1.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/ads/ads-1.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/ads/ads-2.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/ads/ads-2.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/ads/ads-3.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/ads/ads-3.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/ads/ads-4.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/ads/ads-4.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/ads/ads-5.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/ads/ads-5.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-          </div>
-        </div>
-        <div class="horizontal-scroller-container">
-          <h2>grow space</h2>
-          <div class="horizontal-scroller">
-            <div class="description">
-              <p>Development of Grow Space foundation's website.</p>
-              <a href="https://emocjonalnebhp.pl/" target="_blank">See</a>
-            </div>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/emo/emo-1.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/emo/emo-1.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/emo/emo-2.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/emo/emo-2.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/emo/emo-3.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/emo/emo-3.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-            <figure>
-              <picture>
-                <source
-                  srcset="./assets/images/projects-sliders/emo/emo-4.png"
-                  media="(orientation: landscape)"
-                />
-                <img
-                  src="./assets/images/projects-sliders/emo/emo-4.png"
-                  alt=""
-                />
-              </picture>
-            </figure>
-          </div>
-        </div>
-        </div>
+        </section>
       </main>
 
       <footer class="footer">

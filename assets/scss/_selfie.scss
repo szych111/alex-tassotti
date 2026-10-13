@@ -1,9 +1,10 @@
 .selfie-wrapper {
-  --size: 13.5rem;
+  --size: 15rem;
   --gauge: .6;
   --total: calc(var(--size) * 1.6);
 
   padding-block: calc(var(--size) * (var(--gauge)));
+  padding-inline: 3rem;
 
   .face {
     background-color: white;

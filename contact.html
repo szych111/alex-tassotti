@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Code Rehab | Healing Hands for the Internet</title>
+    <link rel="stylesheet" href="./assets/scss/style.css" />
+  </head>
+  <body>
+    <section id="triage" class="intake-section">
+      <div class="container">
+        <div class="intake-box">
+          <h2>Got a page that’s acting weird?</h2>
+          <p>
+            Share your link and what feels broken. I’ll review your site and
+            send back a clear, non-technical triage summary of how to fix it.
+          </p>
+
+          <form
+            onsubmit="event.preventDefault(); alert('Triage request received! I will review your page shortly.');"
+          >
+            <div class="form-group">
+              <label class="form-label" for="site-url">Website URL</label>
+              <input
+                type="url"
+                id="site-url"
+                class="form-input"
+                placeholder="https://yourwebsite.com"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="primary-issue">Main Issue</label>
+              <select id="primary-issue" class="form-select">
+                <option value="mobile">
+                  Layout broken on mobile / unexpected sideways scrolling
+                </option>
+                <option value="ai">
+                  Built with AI and now tangled or unpredictable
+                </option>
+                <option value="speed">Page feels slow or heavy</option>
+                <option value="interactive">
+                  Buttons, forms, or interactive pieces failing
+                </option>
+                <option value="feature">
+                  Need to add new features without breaking existing code
+                </option>
+                <option value="general">
+                  General visual polish &amp; code cleanup
+                </option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="notes"
+                >Brief Description (Optional)</label
+              >
+              <textarea
+                id="notes"
+                class="form-textarea"
+                placeholder="e.g., 'The menu freezes on iPhone and the pricing section overlaps on tablet screens.'"
+              ></textarea>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="email">Your Email Address</label>
+              <input
+                type="email"
+                id="email"
+                class="form-input"
+                placeholder="name@company.com"
+                required
+              />
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary"
+              style="
+                width: 100%;
+                padding: 14px;
+                font-size: 1rem;
+                margin-top: 10px;
+              "
+            >
+              Request Triage Diagnosis
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>

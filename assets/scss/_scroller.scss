@@ -6,13 +6,13 @@
   padding: 0 min(1vw, var(--gap)) min(8vw, 6rem);
 
   h2 {
-    padding-bottom: 1em;
+    // padding-bottom: 1em;
     padding-left: .5em;
     letter-spacing: .05ch;
     font-size: max(3vw, 2.25em);
     text-decoration: none;
   }
-  
+
   .horizontal-scroller {
     padding-bottom: 3rem;
     display: grid;
