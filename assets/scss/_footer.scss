@@ -1,18 +1,33 @@
 footer {
-  text-align: center;
-  margin-block: 3rem;
+  background-color: rgba(var(--dark-rgb), .8);
+
+  padding: 1.5rem 1rem;
+  box-shadow: 0 -rgba(245, 158, 11, 0.12) 8px rgba(15, 23, 42, 0.04);
+  box-shadow: 0px -2px 2px 0px rgba(36, 36, 36, 0.8);
+
+  .contacts {
+    margin-inline: auto;
+  }
 
   .contact-wrapper {
     border-radius: .25rem;
-    margin: .5rem;
     padding: .25rem .5rem .125rem;
     background-color: var(--accent);
     fill: var(--text-light);
     display: inline-block;
+  }
 
-    @media (min-width: 768px) {
+  .contact-wrapper+.contact-wrapper {
+    margin-left: .5rem;
+  }
+
+  @media (min-width: 768px) {
+    padding: 3.5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+
+    .contact-wrapper {
       padding: .375rem .5rem .125rem;
-      margin-inline: 1rem;
 
       svg {
         --svg: 1.5rem;
@@ -21,4 +36,74 @@ footer {
       }
     }
   }
+}
+
+/* Intake Section */
+// .intake-section {
+//   padding: 96px 0 110px;
+// }
+
+.intake-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: 18px;
+  padding: 48px;
+  max-width: 680px;
+  margin: 0 auto 1rem;
+  box-shadow: var(--shadow-md);
+}
+
+.intake-box h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-heading);
+  margin-bottom: 12px;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.intake-box p {
+  color: var(--text-body);
+  text-align: center;
+  margin-bottom: 34px;
+  font-size: 1rem;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border: 1px solid var(--border-card);
+  border-radius: 8px;
+  color: var(--text-heading);
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--accent-yellow);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.12);
+}
+
+.form-textarea {
+  min-height: 100px;
+  resize: vertical;
 }

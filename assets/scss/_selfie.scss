@@ -1,10 +1,12 @@
 .selfie-wrapper {
   --size: 15rem;
   --gauge: .6;
-  --total: calc(var(--size) * 1.6);
+  --turtleneck-height: calc(var(--size) * .35);
+  --face-z: 2;
 
-  padding-block: calc(var(--size) * (var(--gauge)));
+  padding-bottom: calc(var(--turtleneck-height) - 1rem);
   padding-inline: 3rem;
+  position: relative;
 
   .face {
     background-color: white;
@@ -14,7 +16,8 @@
     border-top: .75rem solid var(--semi-accent);
     margin-inline: auto;
     box-shadow: var(--shadow);
-    ;
+    // z-index: var(--face-z);
+    // z-index: 5;
 
     &,
     .bun {
@@ -49,7 +52,8 @@
       top: -40%;
       left: 50%;
       transform: translateX(-50%);
-      z-index: -1;
+      // z-index: calc(var(--face-z)-1);
+      z-index: -5;
     }
 
     .bun,
@@ -69,6 +73,25 @@
       animation-iteration-count: infinite;
       animation-fill-mode: forwards;
     }
+  }
+
+  .turtle-neck {
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    height: var(--turtleneck-height);
+    width: calc(var(--turtleneck-height)*2);
+    transform: translateX(-50%);
+    background-color: rgb(var(--dark-rgb), .8);
+    display: flex;
+    border-top-left-radius: 1rem;
+    border-top-right-radius: 1rem;
+    box-shadow: -2px 0px 3px 0px rgba(0, 0, 0, 0.6), 2px 0px 3px 0px rgba(0, 0, 0, 0.6);
+    z-index: -1;
+  }
+
+  @media (min-width: 768px) {
+    margin-left: 50%;
   }
 }
 

@@ -5,6 +5,8 @@
   --dark: #00246C;
   --dark: #011235;
   --dark: #172a52;
+  --dark-rgb: rgb(23, 42, 82);
+  --dark-rgb: 23, 42, 82;
   --semi-accent: rgba(245, 164, 0, .5);
   --transition: 500ms ease-out;
   --shadow: 1px 2px 2px 2px hsl(0 0% 93%);
@@ -35,27 +37,104 @@
 }
 
 footer {
-  text-align: center;
-  margin-block: 3rem;
+  background-color: rgba(var(--dark-rgb), 0.8);
+  padding: 1.5rem 1rem;
+  box-shadow: 0 -rgba(245, 158, 11, 0.12) 8px rgba(15, 23, 42, 0.04);
+  box-shadow: 0px -2px 2px 0px rgba(36, 36, 36, 0.8);
+}
+footer .contacts {
+  margin-inline: auto;
 }
 footer .contact-wrapper {
   border-radius: 0.25rem;
-  margin: 0.5rem;
   padding: 0.25rem 0.5rem 0.125rem;
   background-color: var(--accent);
   fill: var(--text-light);
   display: inline-block;
 }
+footer .contact-wrapper + .contact-wrapper {
+  margin-left: 0.5rem;
+}
 @media (min-width: 768px) {
+  footer {
+    padding: 3.5rem 3rem;
+    display: flex;
+    justify-content: space-between;
+  }
   footer .contact-wrapper {
     padding: 0.375rem 0.5rem 0.125rem;
-    margin-inline: 1rem;
   }
   footer .contact-wrapper svg {
     --svg: 1.5rem;
     width: var(--svg);
     height: var(--svg);
   }
+}
+
+/* Intake Section */
+.intake-box {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-card);
+  border-radius: 18px;
+  padding: 48px;
+  max-width: 680px;
+  margin: 0 auto 1rem;
+  box-shadow: var(--shadow-md);
+}
+
+.intake-box h2 {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--text-heading);
+  margin-bottom: 12px;
+  text-align: center;
+  letter-spacing: -0.02em;
+}
+
+.intake-box p {
+  color: var(--text-body);
+  text-align: center;
+  margin-bottom: 34px;
+  font-size: 1rem;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-label {
+  display: block;
+  margin-bottom: 8px;
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  background-color: #ffffff;
+  border: 1px solid var(--border-card);
+  border-radius: 8px;
+  color: var(--text-heading);
+  font-size: 0.95rem;
+  font-family: inherit;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--accent-yellow);
+  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.12);
+}
+
+.form-textarea {
+  min-height: 100px;
+  resize: vertical;
 }
 
 .hero {
@@ -66,7 +145,6 @@ footer .contact-wrapper {
   /* Diagnosis Section */
   /* Services Grid */
   /* Reality Check Table */
-  /* Intake Section */
   /* Footer */
 }
 .hero .title-1 {
@@ -273,66 +351,6 @@ footer .contact-wrapper {
   color: #065f46;
   font-weight: 600;
 }
-.hero .intake-section {
-  padding: 96px 0 110px;
-}
-.hero .intake-box {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-card);
-  border-radius: 18px;
-  padding: 48px;
-  max-width: 680px;
-  margin: 0 auto;
-  box-shadow: var(--shadow-md);
-}
-.hero .intake-box h2 {
-  font-size: 2rem;
-  font-weight: 800;
-  color: var(--text-heading);
-  margin-bottom: 12px;
-  text-align: center;
-  letter-spacing: -0.02em;
-}
-.hero .intake-box p {
-  color: var(--text-body);
-  text-align: center;
-  margin-bottom: 34px;
-  font-size: 1rem;
-}
-.hero .form-group {
-  margin-bottom: 20px;
-}
-.hero .form-label {
-  display: block;
-  margin-bottom: 8px;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: var(--text-heading);
-}
-.hero .form-input,
-.hero .form-select,
-.hero .form-textarea {
-  width: 100%;
-  padding: 12px 16px;
-  background-color: #ffffff;
-  border: 1px solid var(--border-card);
-  border-radius: 8px;
-  color: var(--text-heading);
-  font-size: 0.95rem;
-  font-family: inherit;
-  outline: none;
-  transition: all 0.2s ease;
-}
-.hero .form-input:focus,
-.hero .form-select:focus,
-.hero .form-textarea:focus {
-  border-color: var(--accent-yellow);
-  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.12);
-}
-.hero .form-textarea {
-  min-height: 100px;
-  resize: vertical;
-}
 .hero footer {
   border-top: 1px solid var(--border-soft);
   padding: 44px 0;
@@ -537,76 +555,6 @@ footer .contact-wrapper {
   .presentation .row > * {
     flex-basis: 50%;
   }
-}
-
-/* Intake Section */
-.intake-section {
-  padding: 96px 0 110px;
-}
-
-.intake-box {
-  background-color: var(--bg-surface);
-  border: 1px solid var(--border-card);
-  border-radius: 18px;
-  padding: 48px;
-  max-width: 680px;
-  margin: 0 auto;
-  box-shadow: var(--shadow-md);
-}
-
-.intake-box h2 {
-  font-size: 2rem;
-  font-weight: 800;
-  color: var(--text-heading);
-  margin-bottom: 12px;
-  text-align: center;
-  letter-spacing: -0.02em;
-}
-
-.intake-box p {
-  color: var(--text-body);
-  text-align: center;
-  margin-bottom: 34px;
-  font-size: 1rem;
-}
-
-.form-group {
-  margin-bottom: 20px;
-}
-
-.form-label {
-  display: block;
-  margin-bottom: 8px;
-  font-size: 0.88rem;
-  font-weight: 600;
-  color: var(--text-heading);
-}
-
-.form-input,
-.form-select,
-.form-textarea {
-  width: 100%;
-  padding: 12px 16px;
-  background-color: #ffffff;
-  border: 1px solid var(--border-card);
-  border-radius: 8px;
-  color: var(--text-heading);
-  font-size: 0.95rem;
-  font-family: inherit;
-  outline: none;
-  transition: all 0.2s ease;
-}
-
-.form-input:focus,
-.form-select:focus,
-.form-textarea:focus {
-  border-color: var(--accent-yellow);
-  box-shadow: 0 0 0 3px rgba(245, 158, 11, 0.12);
-}
-
-.form-textarea {
-  min-height: 100px;
-  resize: vertical;
 }
 
 .nav-icon {
@@ -1060,9 +1008,11 @@ footer .contact-wrapper {
 .selfie-wrapper {
   --size: 15rem;
   --gauge: .6;
-  --total: calc(var(--size) * 1.6);
-  padding-block: calc(var(--size) * (var(--gauge)));
+  --turtleneck-height: calc(var(--size) * .35);
+  --face-z: 2;
+  padding-bottom: calc(var(--turtleneck-height) - 1rem);
   padding-inline: 3rem;
+  position: relative;
 }
 .selfie-wrapper .face {
   background-color: white;
@@ -1106,7 +1056,7 @@ footer .contact-wrapper {
   top: -40%;
   left: 50%;
   transform: translateX(-50%);
-  z-index: -1;
+  z-index: -5;
 }
 .selfie-wrapper .face .bun,
 .selfie-wrapper .face .glasses {
@@ -1128,6 +1078,25 @@ footer .contact-wrapper {
           animation-iteration-count: infinite;
   -webkit-animation-fill-mode: forwards;
           animation-fill-mode: forwards;
+}
+.selfie-wrapper .turtle-neck {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  height: var(--turtleneck-height);
+  width: calc(var(--turtleneck-height) * 2);
+  transform: translateX(-50%);
+  background-color: rgb(var(--dark-rgb), 0.8);
+  display: flex;
+  border-top-left-radius: 1rem;
+  border-top-right-radius: 1rem;
+  box-shadow: -2px 0px 3px 0px rgba(0, 0, 0, 0.6), 2px 0px 3px 0px rgba(0, 0, 0, 0.6);
+  z-index: -1;
+}
+@media (min-width: 768px) {
+  .selfie-wrapper {
+    margin-left: 50%;
+  }
 }
 
 @-webkit-keyframes winking {
@@ -1548,4 +1517,9 @@ h2,
 
 .healing-hands .img-container {
   flex-basis: 40%;
+}
+
+.limited-width {
+  max-width: 1100px;
+  margin-inline: auto;
 }/*# sourceMappingURL=style.css.map */
