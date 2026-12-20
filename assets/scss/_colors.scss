@@ -1,8 +1,8 @@
 :root {
   --accent: #f5a300;
-  --primary: hsl(348, 96%, 47%);
-  --dark: #00246C;
+  --primary: #eb0533;
   --dark: #011235;
+  --dark: #00246C;
   --dark: #172a52;
   --dark-rgb: rgb(23, 42, 82);
   --dark-rgb: 23, 42, 82;
@@ -36,4 +36,127 @@
   --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
   --shadow-md: 0 12px 32px -4px rgba(15, 23, 42, 0.06);
   --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+// restyling
+
+$font-families: (
+  'fraunces': ('Fraunces', serif),
+  'newsreader': ('Newsreader', serif),
+  'playfair': ('Playfair Display', serif),
+  'commissioner': ('Commissioner', sans-serif),
+  'roboto': ('Roboto', sans-serif),
+  'jetbrains': ('JetBrains Mono', sans-serif),
+);
+
+$font-weights: (
+  100,
+  200,
+  300,
+  400,
+  500,
+  600,
+  700,
+  800,
+  900
+);
+
+:root {
+  --spacer: 0.5rem;
+  --red: #d00000;
+  --yellow: #f5a300;
+  --blue: #003566;
+  --text: #001D3D;
+
+}
+
+$colors: (
+  'red': var(--red),
+  'yellow': var(--yellow),
+  'blue': var(--blue),
+  'text': var(--text),
+);
+
+$color-target: (
+  'bg': background-color,
+  'text': color,
+);
+
+$spacing: (
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+);
+
+@each $clr,
+$val in $colors {
+
+  @each $key,
+  $prop in $color-target {
+    .#{$key}-#{$clr} {
+      #{$prop}: #{$val};
+    }
+  }
+}
+
+
+@each $name,
+$stack in $font-families {
+  .font-#{$name} {
+    font-family: $stack;
+    font-weight: 400;
+  }
+}
+
+@each $weight in $font-weights {
+  .font-#{$weight} {
+    font-weight: $weight;
+  }
+}
+
+$spacing-types: (
+  'm': margin,
+  'p': padding,
+);
+
+$spacing-directions: (
+  '': (),
+  't': (top),
+  'r': (right),
+  'b': (bottom),
+  'l': (left),
+  'x': (inline),
+  'y': (block),
+);
+
+$spacer-steps: 8;
+
+@for $i from 0 through $spacer-steps {
+
+  @each $type-prefix,
+  $type-prop in $spacing-types {
+
+    @each $dir-suffix,
+    $sides in $spacing-directions {
+      .#{$type-prefix}#{$dir-suffix}-#{$i} {
+        @if length($sides)==0 {
+          #{$type-prop}: calc(var(--spacer) * #{$i})
+        }
+
+        @else {
+          @each $side in $sides {
+            #{$type-prop}-#{$side}: calc(var(--spacer) * #{$i});
+          }
+        }
+
+      }
+    }
+  }
+}
+
+.font-22 {
+  font-size: 1.25rem;
 }

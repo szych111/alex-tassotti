@@ -22,58 +22,20 @@ header {
 
   .logo {
     font-size: min(2rem, 5vw);
-    //background-color: aqua;
-    letter-spacing: .375ch;
-
-    // .at {
-      //font-weight: 200;
-    //  }
-
-    .studio {
-      text-transform: uppercase;
-    }
-
-    .i {
-      position: relative;
-      --size: .25em;
-      content: "";
-      display: inline-block;
-      background-color: var(--dark);
-      height: calc(var(--size) * 2);
-      width: var(--size);
-      margin-left: calc(var(--size) * .375);
-      margin-right: calc(var(--size) * 1);
-
-      &:before {
-        content: "";
-        background-color: var(--primary);
-        height: calc(var(--size) * 1.25);
-        width: calc(var(--size) * 1.25);
-        border-radius: 50%;
-        position: absolute;
-        z-index: 1000;
-        top: calc(var(--size) * -1.5);
-        left: calc(var(--size) * -.125);
-      }
-    }
   }
 }
 
 .square {
-  --distance: .75rem;
+  --distance: .625rem;
 
   content: "";
   background-color: var(--primary);
-  height: 0.25em;
-  width: 0.25em;
+  height: var(--distance);
+  width: var(--distance);
   display: inline-block;
-  margin-bottom: -1px;
+  margin-bottom: .375ch;
   // margin-right: var(--distance);
-  border-radius: 50%;
-
-  // &:last-of-type {
-  // margin-left: var(--distance);
-  // }
+  // border-radius: 50%;
 }
 
 nav {

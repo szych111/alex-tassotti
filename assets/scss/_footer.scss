@@ -1,12 +1,16 @@
 footer {
+  // width: min(100%, 1100px);
   background-color: rgba(var(--dark-rgb), .8);
-
-  padding: 1.5rem 1rem;
   box-shadow: 0 -rgba(245, 158, 11, 0.12) 8px rgba(15, 23, 42, 0.04);
   box-shadow: 0px -2px 2px 0px rgba(36, 36, 36, 0.8);
 
+  &>div {
+    padding: 1.5rem 1rem;
+
+  }
+
   .contacts {
-    margin-inline: auto;
+    text-align: center;
   }
 
   .contact-wrapper {
@@ -22,9 +26,11 @@ footer {
   }
 
   @media (min-width: 768px) {
-    padding: 3.5rem 3rem;
-    display: flex;
-    justify-content: space-between;
+    &>div {
+      padding: 3.5rem 3rem;
+      display: flex;
+      justify-content: space-between;
+    }
 
     .contact-wrapper {
       padding: .375rem .5rem .125rem;
