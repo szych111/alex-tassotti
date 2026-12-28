@@ -1,12 +1,14 @@
+@use "sass:list";
+
 :root {
   --accent: #f5a300;
   --primary: #eb0533;
   --dark: #011235;
-  --dark: #00246C;
+  --dark: #00246c;
   --dark: #172a52;
   --dark-rgb: rgb(23, 42, 82);
   --dark-rgb: 23, 42, 82;
-  --semi-accent: rgba(245, 164, 0, .5);
+  --semi-accent: rgba(245, 164, 0, 0.5);
   --transition: 500ms ease-out;
   --shadow: 1px 2px 2px 2px hsl(0 0% 93%);
   --text-lighter: hsl(210 50% 95%);
@@ -35,76 +37,73 @@
   --gradient-button: linear-gradient(135deg, #f59e0b 0%, #d97706 100%);
   --shadow-sm: 0 2px 8px rgba(15, 23, 42, 0.04);
   --shadow-md: 0 12px 32px -4px rgba(15, 23, 42, 0.06);
-  --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-main:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue",
+    Arial, sans-serif;
 }
 
 // restyling
 
 $font-families: (
-  'fraunces': ('Fraunces', serif),
-  'newsreader': ('Newsreader', serif),
-  'playfair': ('Playfair Display', serif),
-  'commissioner': ('Commissioner', sans-serif),
-  'roboto': ('Roboto', sans-serif),
-  'jetbrains': ('JetBrains Mono', sans-serif),
+  "fraunces": (
+    "Fraunces",
+    serif,
+  ),
+  "newsreader": (
+    "Newsreader",
+    serif,
+  ),
+  "playfair": (
+    "Playfair Display",
+    serif,
+  ),
+  "commissioner": (
+    "Commissioner",
+    sans-serif,
+  ),
+  "roboto": (
+    "Roboto",
+    sans-serif,
+  ),
+  "jetbrains": (
+    "JetBrains Mono",
+    sans-serif,
+  ),
 );
 
-$font-weights: (
-  100,
-  200,
-  300,
-  400,
-  500,
-  600,
-  700,
-  800,
-  900
-);
+$font-weights: (100, 200, 300, 400, 500, 600, 700, 800, 900);
 
 :root {
   --spacer: 0.5rem;
   --red: #d00000;
   --yellow: #f5a300;
   --blue: #003566;
-  --text: #001D3D;
-
+  --text: #001d3d;
 }
 
 $colors: (
-  'red': var(--red),
-  'yellow': var(--yellow),
-  'blue': var(--blue),
-  'text': var(--text),
+  "red": var(--red),
+  "yellow": var(--yellow),
+  "blue": var(--blue),
+  "text": var(--text),
 );
 
 $color-target: (
-  'bg': background-color,
-  'text': color,
+  "bg": background-color,
+  "text": color,
 );
 
-$spacing: (
-  1,
-  2,
-  3,
-  4,
-  5,
-  6
-);
+$spacing: (1, 2, 3, 4, 5, 6);
 
-@each $clr,
-$val in $colors {
-
-  @each $key,
-  $prop in $color-target {
+@each $clr, $val in $colors {
+  @each $key, $prop in $color-target {
     .#{$key}-#{$clr} {
       #{$prop}: #{$val};
     }
   }
 }
 
-
-@each $name,
-$stack in $font-families {
+@each $name, $stack in $font-families {
   .font-#{$name} {
     font-family: $stack;
     font-weight: 400;
@@ -118,40 +117,45 @@ $stack in $font-families {
 }
 
 $spacing-types: (
-  'm': margin,
-  'p': padding,
+  "m": margin,
+  "p": padding,
 );
 
 $spacing-directions: (
-  '': (),
-  't': (top),
-  'r': (right),
-  'b': (bottom),
-  'l': (left),
-  'x': (inline),
-  'y': (block),
+  "": (),
+  "t": (
+    top,
+  ),
+  "r": (
+    right,
+  ),
+  "b": (
+    bottom,
+  ),
+  "l": (
+    left,
+  ),
+  "x": (
+    inline,
+  ),
+  "y": (
+    block,
+  ),
 );
 
 $spacer-steps: 8;
 
 @for $i from 0 through $spacer-steps {
-
-  @each $type-prefix,
-  $type-prop in $spacing-types {
-
-    @each $dir-suffix,
-    $sides in $spacing-directions {
+  @each $type-prefix, $type-prop in $spacing-types {
+    @each $dir-suffix, $sides in $spacing-directions {
       .#{$type-prefix}#{$dir-suffix}-#{$i} {
-        @if length($sides)==0 {
-          #{$type-prop}: calc(var(--spacer) * #{$i})
-        }
-
-        @else {
+        @if list.length($sides) == 0 {
+          #{$type-prop}: calc(var(--spacer) * #{$i});
+        } @else {
           @each $side in $sides {
             #{$type-prop}-#{$side}: calc(var(--spacer) * #{$i});
           }
         }
-
       }
     }
   }

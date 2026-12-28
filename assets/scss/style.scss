@@ -1,15 +1,14 @@
 // @use "healing-hands";
 @use "colors";
+@use "footer";
+@use "intro";
+@use "mid-section";
+@use "projects";
+@use "scroller";
+@use "selfie";
+@use "responsive";
+@use "header";
 @import url("https://fonts.googleapis.com/css2?family=Work+Sans:wght@100..900&display=swap");
-@import "footer";
-@import "intro";
-@import "mid-section";
-@import "projects";
-@import "scroller";
-@import "selfie";
-@import "responsive";
-@import "header";
-
 
 *,
 *::before,
@@ -41,7 +40,7 @@ picture {
   background-repeat: no-repeat;
   background-size: cover;
   object-fit: cover;
-  shape-margin: .75rem;
+  shape-margin: 0.75rem;
 }
 
 input,
@@ -70,12 +69,12 @@ p {
   max-width: 550px;
   font-weight: 400;
   line-height: 1.7;
-  margin-bottom: .75em;
+  margin-bottom: 0.75em;
 }
 
 main {
   @media (min-width: 992px) {
-    padding: .75rem 1.5rem .125rem;
+    padding: 0.75rem 1.5rem 0.125rem;
   }
 }
 
@@ -93,8 +92,8 @@ span[role="button"] {
   justify-content: center;
   font-weight: 600;
   font-size: 0.92rem;
-  padding: .75em 1.5em;
-  border-radius: .25rem;
+  padding: 0.75em 1.5em;
+  border-radius: 0.25rem;
   text-decoration: none;
   transition: all 0.2s ease;
   border: none;
@@ -142,8 +141,11 @@ span[role="button"] {
 .flex-desktop {
   display: flex;
   justify-content: space-between;
-  align-items: center;
   flex-direction: column;
+
+  &.align-center {
+    align-items: center;
+  }
 
   @media (min-width: 992px) {
     flex-direction: row;
@@ -162,7 +164,7 @@ header a {
 
   &:hover,
   &:focus-visible {
-    opacity: .6;
+    opacity: 0.6;
   }
 }
 
@@ -202,7 +204,7 @@ h2,
 
 .title-1 {
   font-size: max(5vw, 3rem);
-  letter-spacing: -.125ch;
+  letter-spacing: -0.125ch;
 }
 
 .title-2 {
@@ -226,7 +228,7 @@ h2,
     list-style: none;
     flex-basis: 30%;
     border-radius: 1.5rem;
-    box-shadow: 1px 1px 2px rgba(0 0 0 / .5);
+    box-shadow: 1px 1px 2px rgba(0 0 0 / 0.5);
     padding: 1rem 1.5rem;
   }
 }
@@ -249,7 +251,7 @@ h2,
   .fonts {
     justify-content: space-between;
 
-    &>div {
+    & > div {
       flex-basis: 45%;
     }
   }
@@ -260,7 +262,32 @@ h2,
       height: var(--dia);
       width: var(--dia);
       border-radius: 50%;
-      margin-right: 1rem
+      margin-right: 1rem;
     }
+  }
+}
+
+// content sandbox
+
+.container .flex-desktop {
+  gap: 1rem;
+  margin-block: 0.5rem;
+  border: 2px solid var(--yellow);
+
+  & > div {
+    flex-grow: 1;
+    flex-basis: 15%;
+    padding: 0.25rem;
+    height: 100%;
+  }
+
+  & > div:nth-of-type(2) {
+    border-left: 2px solid var(--yellow);
+    border-right: 2px solid var(--yellow);
+  }
+
+  & > div:nth-of-type(2),
+  & > div:last-of-type {
+    flex-basis: 45%;
   }
 }
